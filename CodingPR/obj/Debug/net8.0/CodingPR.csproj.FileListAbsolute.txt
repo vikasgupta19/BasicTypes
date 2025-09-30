@@ -1,0 +1,14 @@
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\bin\Debug\net8.0\CodingPR.exe
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\bin\Debug\net8.0\CodingPR.deps.json
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\bin\Debug\net8.0\CodingPR.runtimeconfig.json
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\bin\Debug\net8.0\CodingPR.dll
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\bin\Debug\net8.0\CodingPR.pdb
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\CodingPR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\CodingPR.AssemblyInfoInputs.cache
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\CodingPR.AssemblyInfo.cs
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\CodingPR.csproj.CoreCompileInputs.cache
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\CodingPR.dll
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\refint\CodingPR.dll
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\CodingPR.pdb
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\CodingPR.genruntimeconfig.cache
+C:\Users\I548921\source\repos\BasicTypes\CodingPR\obj\Debug\net8.0\ref\CodingPR.dll
